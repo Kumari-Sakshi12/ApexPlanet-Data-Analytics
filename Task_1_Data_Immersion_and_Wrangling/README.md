@@ -1,44 +1,46 @@
-# Task 1: Data Immersion and Wrangling
-
-## Internship
+Task 1: Data Immersion and Wrangling
+Internship
 ApexPlanet Data Analytics Internship
 
-## Project Overview
-The objective of this task is to explore and understand the given dataset, perform data cleaning, and carry out Exploratory Data Analysis (EDA) using Python.
+#Project Overview
+The objective of this task is to explore and understand the given dataset, perform data cleaning, and conduct Exploratory Data Analysis (EDA) using Python.
 
-## Tools and Technologies
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+#Tools and Technologies
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Jupyter Notebook
 
-## Tasks Performed
-1. Loaded and explored the dataset.
-2. Checked dataset shape, columns, and data types.
-3. Identified and handled missing values.
-4. Checked and removed duplicate records.
-5. Detected outliers using the IQR method.
-6. Generated statistical summaries.
-7. Created visualizations:
-  ## Data Visualizations
+#Tasks Performed
+Loaded and explored the dataset.
+Examined dataset shape, columns, and data types.
+Identified and handled missing values.
+Checked for and removed duplicate records.
+Detected outliers using the IQR method.
+Generated statistical summaries.
+Performed Exploratory Data Analysis (EDA).
+Identified key insights from the dataset.
+
+#Data Visualizations
 The following visualizations were created to explore the dataset:
 
-1. **Missing Values Visualization** – To identify missing values in the dataset.
-2. **Histogram of Numeric Columns** – To understand the distribution of numerical data.
-3. **Product Category Distribution** – To analyze the distribution of products across categories.
-4. **Total Sales by Product** – To compare total sales across different products.
-5. **Age Distribution** – To understand the age distribution of customers.
-8. Identified key insights from the dataset.
+Missing Values Visualization – Identified missing values in the dataset.
+Histogram of Numeric Columns – Analyzed the distribution of numerical variables.
+Product Category Distribution – Examined product distribution across different categories.
+Total Sales by Product – Compared total sales across different products.
+Age Distribution – Analyzed the age distribution of customers.
 
-## Project Files
-- `Task1_Data_Cleaning.ipynb` – Jupyter Notebook containing the analysis and data cleaning process.
-- `dataanalytics_dataset.csv` – Original dataset.
-- `cleaned_data.csv` – Cleaned dataset.
+#Project Files
+Task1.ipynb – Jupyter Notebook containing data exploration, data cleaning, EDA, and visualizations.
+dataanalytics_dataset.csv – Original dataset used for analysis.
+cleaned_data.csv – Cleaned dataset after handling missing values, duplicates, and outliers.
 
-## Outcome
-Gained practical experience in data exploration, data cleaning, statistical analysis, and data visualization using Python.
+#Outcome
+Gained practical experience in data exploration, data cleaning, statistical analysis, outlier detection, and data visualization using Python.
 
-## Author
+#Author
 Data Analytics Intern
+
+Internship: ApexPlanet Data Analytics Internship
